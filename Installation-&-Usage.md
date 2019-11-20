@@ -11,7 +11,7 @@ Here's what you specifically need to do to specifically install this plugin for 
 (for example, my plugin is a Godot Engine's project which folder is in `C:\Users\Nicolò\Documents\GodotProjects\GithubIntegration`)  
   - _repository link:_ `https://github.com/fenix-hub/godot-engine.github-integration.git` 
 
-* **Downloading ZIP file:  **
+* **Downloading ZIP file:**
   - extract the content of the folder `godot-engine.github-integration-<version>` to your project folder. 
 The content should be `addons (folder) , VERSION.md , README.md , .gitignore`. You can just move the `addons` folder in your project folder. If you already have an `addons` folder inside your project folder, just add the `addons/github-integration` zipped folder to your `addons` folder. From the editor you project folder should look like `res://addons/github-integration/...`  
 
