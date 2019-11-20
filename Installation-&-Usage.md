@@ -31,7 +31,7 @@ If an `addons/github-integration` folder is successfully added to your project, 
 ### But how do I use it?  
 Each plugin you install must be _activated_ to work.  
 In Godot Engine, go to `Project > Project Settings > Plugins > GitHub Integration` and under `status` select `active`.  
+![header2](https://i.imgur.com/LeMhzKL.png)  
 Now you new button will appear in the _Toolbar_, the "GitHub" button.
-![header2](https://i.imgur.com/LeMhzKL.png)
 
 Everything is now ready, let's start using this plugin!
