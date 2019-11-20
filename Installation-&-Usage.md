@@ -28,7 +28,7 @@ If an `addons/github-integration` folder is successfully added to your project, 
 
 ![header](https://i.imgur.com/Ma2RwcD.png)
 
-### But how do I use it?  
+## But how do I use it?  
 Each plugin you install must be _activated_ to work.  
 In Godot Engine, go to `Project > Project Settings > Plugins > GitHub Integration` and under `status` select `active`.  
 ![header2](https://i.imgur.com/LeMhzKL.png)  
