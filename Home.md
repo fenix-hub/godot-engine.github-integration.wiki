@@ -10,3 +10,5 @@ _If you are **NOT** a beginner with GitHub_ , I simply recommend you to use this
 This plugin is not intended to replace GitHub's platforms like Web and PC/MAC since it won't implement ALL of its feature, but this plugin implements _just the right features_ you need to manage, edit, share and distrebute your project on GitHub, using the principal Git capbilities: commit, branch managing, clone, pull, gists.
 
 Without further ado, let's begin with a list of all useful pages you need.
+
+1. [Installation & Usage](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage)
