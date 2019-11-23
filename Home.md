@@ -12,3 +12,6 @@ This plugin is not intended to replace GitHub's platforms like Web and PC/MAC si
 Without further ado, let's begin with a list of all useful pages you need.
 
 1. [Installation & Usage](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage)
+2. LogIn & User Panel
+3. Managing your repositories
+4. Managing your gists
