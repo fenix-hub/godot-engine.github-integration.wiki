@@ -2,4 +2,5 @@
 #### [Installation & Usage](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage)  
 * [[1] Manual Installation](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage#1-manual-installation)  
 * [[2] Automatic Installation](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage#2-automatic-installation)
-* [[3] How to use](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage#but-how-do-i-use-it)
+* [[3] How to use](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage#but-how-do-i-use-it)  
+#### [LogIn & User Panel](https://github.com/fenix-hub/godot-engine.github-integration/wiki/LogIn-&-User-Panel)
