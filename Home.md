@@ -13,5 +13,5 @@ Without further ado, let's begin with a list of all useful pages you need.
 
 1. [Installation & Usage](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Installation-&-Usage)
 2. [LogIn & User Panel](https://github.com/fenix-hub/godot-engine.github-integration/wiki/LogIn-&-User-Panel)
-3. Managing your repositories
+3. [Managing your repositories](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories)
 4. Managing your gists
