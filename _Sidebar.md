@@ -7,5 +7,5 @@
 #### [Managing your Repositories](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories)  
 * [Create a new Repository](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#create-a-new-repository)  
 * [Manage an existing Repository](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#manage-an-existing-repository)
-* [[1] Commit to Repository](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#commit-to-repository)  
-* [[2] Delete resources](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#delete-resources)  
+* * [Commit to Repository](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#commit-to-repository)  
+* * [Delete resources](https://github.com/fenix-hub/godot-engine.github-integration/wiki/Managing-your-repositories#delete-resources)  
